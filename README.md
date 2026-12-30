@@ -16,13 +16,31 @@
 
 I'm an **Artificial Intelligence and Data Science** student at **UADE** (Universidad Argentina de la Empresa), based in Buenos Aires, Argentina.
 
-I'm interested in **data analysis** and in using **artificial intelligence to optimize processes and support decision-making**. I learn best by building: most of the projects on this profile started as my own initiative to apply what I study to real data and real questions.
+I'm interested in **data analysis** and in using **artificial intelligence to optimize processes and support decision-making**. I learn best by building: through team, university and personal projects, I apply what I study to real data and real questions.
 
 I'm looking for my **first professional experience** — an **internship or junior role** in data analysis, data science or artificial intelligence, preferably **part-time (20 hours per week)** so I can keep studying alongside it.
 
 ---
 
 ## 📂 Highlighted Projects
+
+### 🌾 Agroclimatic Yield Prediction (El Niño 2026–27) — *Completed*
+
+Team project at the UADE Computer Club (**imas Tech Club**). We built a machine learning model (**XGBoost**) to estimate **soybean and corn yields** by department in Santa Fe and Entre Ríos, Argentina, and measured its error in El Niño years.
+
+I contributed to the **yield data**:
+
+- Helped source and implement the project's yield dataset: Argentine Ministry of Agriculture (MAGyP) crop estimates at department level, **1969/70–2025/26**
+- Helped evaluate data coverage across six provinces to select the pilot region: **35 departments covering 86% of the planted area**, with no data gaps
+- Helped prepare the clean yield data that feeds the model's master table, which the team combined with climate, ENSO and satellite (NDVI) data
+
+`Python` · `pandas` · `XGBoost`
+
+🔗 The project is hosted on the club's account: you can see it in the [**imas Tech Club repository**](https://github.com/imas-Tech-Club/AnalisisAgroClimatico).
+
+*Commits were handled by other team members; I shared my work with them directly.*
+
+---
 
 ### 🎲 [BoardGameGeek Data Analysis](https://github.com/mazzitellilean-beep/BoardGameGeek-Data-Analysis-UADE) — *Completed*
 
@@ -52,9 +70,9 @@ My first personal data science project: an exploratory analysis comparing **GDP 
 ## 🎓 Education
 
 **Bachelor's Degree in Artificial Intelligence and Data Science** (4-year program)  
-📍 Universidad Argentina de la Empresa (UADE) — *Mar 2026 – present*
+📍 Universidad Argentina de la Empresa (UADE) — *Mar 2026 – Dec 2029 (expected)* · GPA: **8/10**
 
-So far I've built a foundation in **Python and R programming, basic SQL, algebra, calculus and AI ethics**, with a strong focus on **statistics** and the data science workflow: data collection and cleaning, exploratory analysis, modeling and communication of results.
+So far I've built a foundation in **Python and R programming, basic SQL, algebra, calculus, introduction to AI and AI ethics**, with a strong focus on **statistics** and the data science workflow: data collection and cleaning, exploratory analysis, modeling and communication of results.
 
 ---
 
@@ -64,6 +82,7 @@ So far I've built a foundation in **Python and R programming, basic SQL, algebra
 |---|---|---|
 | **Cambridge First Certificate Exam (FCE)** — Score 183, CEFR level **C1** | Cambridge English | Feb 2026 |
 | **Introduction to Data Science with R** | UADE | Mar – Jun 2026 |
+| **Data Saturday LATAM Argentina** — Certificate of attendance (talks on Power BI, SQL, Excel, Python and data roles) | Data Saturday LATAM | Sept 2026 |
 
 ---
 
@@ -121,11 +140,3 @@ I'm always open to conversations about opportunities, collaboration, or just tal
 | 🎓 University Email | [lmazzitelli@uade.edu.ar](mailto:lmazzitelli@uade.edu.ar) |
 
 ---
-
-<div align="center">
-
-*"The best way to get started is to quit talking and begin doing."*
-
-**Curious · Self-driven · Ready to learn**
-
-</div>
